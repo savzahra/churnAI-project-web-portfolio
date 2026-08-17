@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sav — Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- PDF.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.4.168/pdf.min.mjs"
+            type="module"></script>
+</head>
+
+<body>
+
+    <main id="portfolio">
+        <!-- PDF pages will be rendered here -->
+    </main>
+
+    <!-- Navigation -->
+    <button id="prevBtn" class="nav-btn prev" aria-label="Previous slide">
+        ←
+    </button>
+
+    <button id="nextBtn" class="nav-btn next" aria-label="Next slide">
+        →
+    </button>
+
+    <!-- Progress -->
+    <div class="progress">
+        <span id="currentPage">01</span>
+        <span class="divider">/</span>
+        <span id="totalPages">--</span>
+    </div>
+
+    <!-- Loading -->
+    <div id="loading">
+        <div class="loader"></div>
+        <p>Loading portfolio...</p>
+    </div>
+
+    <script src="script.js" type="module"></script>
+
+</body>
+</html>
